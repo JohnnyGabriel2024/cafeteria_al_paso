@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Cafetería Al Paso | Café de máquina y comida rápida para llevar</title>
+
+<meta name="description" content="Cafetería Al Paso ofrece café de máquina, sándwiches preparados al momento, pastelería y bebidas refrescantes en un ambiente cercano pensado para quienes buscan calidad y rapidez.">
+<meta name="author" content="Cafetería Al Paso">
+<meta name="robots" content="index, follow">
+
+<meta property="og:title" content="Cafetería Al Paso">
+<meta property="og:description" content="Café de calidad, sándwiches frescos y pastelería para disfrutar al paso.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+
+<link rel="icon" href="favicon.ico">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+padding-top:70px;
+font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+line-height:1.6;
+}
+
+section{
+scroll-margin-top:90px;
+}
+
+/* HERO */
+
+.hero{
+padding:120px 0;
+background:linear-gradient(135deg,#f8f9fa,#e9ecef);
+}
+
+/* TARJETAS PRODUCTOS */
+
+.servicio{
+padding:30px;
+border-radius:12px;
+background:white;
+box-shadow:0 6px 20px rgba(0,0,0,0.06);
+transition:all .25s ease;
+height:100%;
+}
+
+.servicio:hover{
+transform:translateY(-5px);
+transition:transform .2s;
+}
+
+/* TESTIMONIOS */
+
+.testimonio{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 6px 18px rgba(0,0,0,0.05);
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+}
+
+footer a{
+color:white;
+font-size:1.4rem;
+}
+
+/* WHATSAPP */
+
+.whatsapp-float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+border-radius:50%;
+width:60px;
+height:60px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+z-index:1000;
+text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a href="https://wa.me/56971375871"
+class="whatsapp-float"
+target="_blank"
+aria-label="Contactar por WhatsApp">
+<i class="bi bi-whatsapp"></i>
+</a>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand" href="#">Cafetería Al Paso</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#menu"
+aria-controls="menu"
+aria-expanded="false"
+aria-label="Toggle navigation">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#inicio">Inicio</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#sobre">Sobre Nosotros</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#productos">Productos</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#testimonios">Testimonios</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contacto">Contacto</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section id="inicio" class="hero">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-md-6">
+
+<h1>Cafetería Al Paso</h1>
+
+<p class="lead">Café de calidad, sándwiches frescos y pastelería para acompañar tu día, pensado para quienes buscan algo rico y rápido.</p>
+
+<a href="#contacto" class="btn btn-primary btn-lg mt-3">
+Contáctanos
+</a>
+
+</div>
+
+<div class="col-md-6 text-center">
+
+<img
+src="https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+class="img-fluid rounded"
+alt="Taza de café recién preparado en cafetería"
+loading="lazy">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SOBRE -->
+
+<section id="sobre" class="py-5">
+
+<div class="container">
+
+<h2 class="text-center mb-4">Sobre Nosotros</h2>
+
+<p class="text-center">Somos una cafetería de barrio pensada para quienes disfrutan un buen café y algo rico para acompañarlo. Ofrecemos café de máquina, sándwiches preparados al momento, productos de pastelería y bebidas refrescantes en un ambiente cercano e informal. Nuestro concepto es cafetería al paso, ideal para quienes buscan calidad, rapidez y conveniencia en su día a día.</p>
+
+</div>
+
+</section>
+
+<!-- PRODUCTOS -->
+
+<section id="productos" class="py-5 bg-light">
+
+<div class="container">
+
+<h2 class="text-center mb-5">Productos</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="servicio text-center">
+
+<img src="https://images.unsplash.com/photo-1511920170033-f8396924c348"
+class="img-fluid rounded mb-3"
+alt="Variedad de cafés preparados"
+loading="lazy">
+
+<h4>Cafés</h4>
+
+<p>
+Espresso<br>
+Americano<br>
+Café con Leche<br>
+Cappuccino<br>
+Latte<br>
+Cortado
+</p>
+
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="servicio text-center">
+
+<img src="https://images.unsplash.com/photo-1509440159596-0249088772ff"
+class="img-fluid rounded mb-3"
+alt="Pastelería y bollería artesanal"
+loading="lazy">
+
+<h4>Pastelería y Dulces</h4>
+
+<p>
+Croissants y facturas<br>
+Muffins<br>
+Pasteles pequeños<br>
+Galletas<br>
+Barras de granola
+</p>
+
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="servicio text-center">
+
+<img src="https://images.unsplash.com/photo-1550507992-eb63ffee0847"
+class="img-fluid rounded mb-3"
+alt="Sándwiches y opciones saladas"
+loading="lazy">
+
+<h4>Opciones Saladas y Snacks</h4>
+
+<p>
+Sándwiches de miga<br>
+Chapatas<br>
+Empanadas<br>
+Quiches<br>
+Yogur con granola
+</p>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIOS -->
+
+<section id="testimonios" class="py-5">
+
+<div class="container">
+
+<h2 class="text-center mb-5">Testimonios</h2>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+<div class="testimonio">
+<p>El café es excelente y los sándwiches siempre están frescos. Ideal para pasar a buscar algo rico antes del trabajo.</p>
+<strong>— Cliente habitual</strong>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="testimonio">
+<p>Un lugar sencillo pero muy acogedor. Siempre encuentro algo rico para acompañar mi café.</p>
+<strong>— Vecina del barrio</strong>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section id="contacto" class="py-5 bg-light">
+
+<div class="container">
+
+<h2 class="text-center mb-4">Contacto</h2>
+
+<form action="https://api.web3forms.com/submit" method="POST">
+
+<input type="hidden" name="access_key" value="89c69b80-22ac-4b57-bfb8-410aa35b1c70">
+
+<input type="hidden" name="subject" value="Nuevo mensaje desde Cafetería Al Paso">
+
+<input type="hidden" name="redirect" value="gracias.html">
+
+<input type="hidden" name="from_name" value="Cafetería Al Paso">
+
+<div class="mb-3">
+<input type="text" class="form-control" name="nombre" placeholder="Nombre" required>
+</div>
+
+<div class="mb-3">
+<input type="email" class="form-control" name="email" placeholder="Email" required>
+</div>
+
+<div class="mb-3">
+<textarea class="form-control" name="mensaje" rows="4" placeholder="Mensaje"></textarea>
+</div>
+
+<button type="submit" class="btn btn-primary btn-lg">
+Enviar
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="py-4">
+
+<div class="container text-center">
+
+<p>© Cafetería Al Paso</p>
+
+<div class="mt-3">
+
+<a href="https://www.facebook.com/gabriel.solan.9?locale=es_LA" class="me-3"><i class="bi bi-facebook"></i></a>
+<a href="https://www.instagram.com/opengappa_tech" class="me-3"><i class="bi bi-instagram"></i></a>
+<a href="https://linkedin.com/in/gabriel-eterovic-120186168"><i class="bi bi-linkedin"></i></a>
+
+</div>
+
+</div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+/* cerrar menú móvil */
+
+const navLinks = document.querySelectorAll(".nav-link");
+const menu = document.getElementById("menu");
+
+navLinks.forEach(link=>{
+link.addEventListener("click",()=>{
+if(window.innerWidth < 992){
+const bsCollapse = new bootstrap.Collapse(menu,{toggle:false});
+bsCollapse.hide();
+}
+});
+});
+
+</script>
+
+<script>
+
+/* limpiar formulario */
+
+const form = document.querySelector("form");
+
+form.addEventListener("submit", function(){
+setTimeout(function(){
+form.reset();
+},500);
+});
+
+</script>
+
+</body>
+</html>
